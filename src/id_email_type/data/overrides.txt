@@ -1,0 +1,11 @@
+# Project-local personal domains, layered ON TOP of the vendored list.
+#
+# Hand-edit this file, not personal_domains.txt -- a refresh regenerates that
+# one and would discard anything added there. Entries here survive refreshes.
+#
+# Each domain below is a consumer mailbox that upstream misses. Both were found
+# in docs/realtor_emails.csv and confirmed absent from every candidate list
+# surveyed, so without these two lines they classify as `business`.
+
+alltel.net
+gulftel.com

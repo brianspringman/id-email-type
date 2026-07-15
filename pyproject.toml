@@ -1,0 +1,48 @@
+[project]
+name = "id-email-type"
+version = "0.1.0"
+description = "Classify email addresses as business or personal, by domain."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Brian Springman" }]
+keywords = ["email", "classification", "domain", "csv", "xlsx"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Text Processing :: Filters",
+]
+requires-python = ">=3.11"
+dependencies = [
+    "openpyxl>=3.1",
+    "rapidfuzz>=3.0",
+]
+
+[project.scripts]
+id-email-type = "id_email_type.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/id_email_type"]
+# The domain list is data, not code. Without this the wheel ships without it and
+# every address classifies as business.
+artifacts = ["src/id_email_type/data/*.txt"]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6",
+]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RET"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

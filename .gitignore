@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claude Code — local overrides stay local; .claude/settings.json is shared
+.claude/settings.local.json
+
+# Source data and output. Real contact data does not belong in history: once
+# committed it is there permanently, and a later `git rm` won't remove it from
+# earlier commits. Nothing in the repo depends on these — the tests build their
+# own fixtures, and the CLI takes any path you give it.
+/docs/*.csv
+/docs/*.xlsx
+/realtor_emails.csv
+*.classified.csv
+*.classified.xlsx
