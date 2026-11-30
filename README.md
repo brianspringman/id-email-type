@@ -145,7 +145,8 @@ MIT — see [LICENSE](LICENSE).
 
 The bundled domain list is from
 [Kikobeats/free-email-domains](https://github.com/Kikobeats/free-email-domains),
-also MIT, with its copyright notice retained in
+also MIT. Third-party attribution is in [NOTICE](NOTICE), and the upstream
+copyright notice is retained verbatim in
 `src/id_email_type/data/LICENSE.free-email-domains`.
 
 The broader [okutbay gist](https://gist.github.com/okutbay/5b4974b70673dfdcc21c517632c1f984)

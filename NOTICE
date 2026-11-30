@@ -1,0 +1,19 @@
+id-email-type
+Copyright (c) 2026 Brian Springman
+
+Licensed under the MIT License. See LICENSE.
+
+--------------------------------------------------------------------------------
+
+This product bundles a list of public email-service domains at
+
+    src/id_email_type/data/personal_domains.txt
+
+taken from https://github.com/Kikobeats/free-email-domains
+
+    Copyright (c) 2017 Kiko Beats <josefrancisco.verdu@gmail.com>
+    Licensed under the MIT License.
+
+The upstream copyright and permission notice is retained verbatim at
+
+    src/id_email_type/data/LICENSE.free-email-domains
